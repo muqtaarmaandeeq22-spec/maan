@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #d6c4ae;
+}
+
+.title {
+  text-align: center;
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+
+.menu {
+  max-width: 900px;
+  margin: auto;
+}
+
+.menu-box {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  border: 2px dashed #444;
+  padding: 25px;
+  margin-bottom: 40px;
+  background: linear-gradient(
+    to right,
+    rgba(240, 196, 184, 0.9),
+    rgba(230, 179, 166, 0.9)
+  );
+}
+
+.menu-box.reverse {
+  flex-direction: row-reverse;
+}
+
+.food-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+}
+
+.menu-text p {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dotted #333;
+  padding: 6px 0;
+}
+
+.order {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.order input {
+  padding: 10px;
+  width: 180px;
+  margin: 5px;
+}
+
+.order button {
+  padding: 10px 25px;
+  cursor: pointer;
+  background-color: #444;
+  color: white;
+  border: none;
+}
+
+.order button:hover {
+  background-color: #222;
+}

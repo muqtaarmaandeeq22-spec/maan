@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">FOOD MENU</h1>
+
+<div class="menu">
+
+  <!-- CHICKEN -->
+  <div class="menu-box">
+    <img src="https://images.pexels.com/photos/410648/pexels-photo-410648.jpeg?auto=compress&cs=tinysrgb&w=800"
+         class="food-img" alt="Chicken">
+    <div class="menu-text">
+      <h2>CHICKEN MENU</h2>
+      <p>Chicken Caesar Salad <span>$20</span></p>
+      <p>Teriyaki Chicken <span>$20</span></p>
+      <p>Chicken with Potato <span>$20</span></p>
+      <p>Creamy Chicken <span>$20</span></p>
+    </div>
+  </div>
+
+  <!-- STEAK -->
+  <div class="menu-box reverse">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
+         class="food-img" alt="Steak">
+    <div class="menu-text">
+      <h2>STEAK MENU</h2>
+      <p>Steak with Potato <span>$25</span></p>
+      <p>T-Bone Steak <span>$25</span></p>
+      <p>Rib Eye Steak <span>$25</span></p>
+      <p>Salmon Steak <span>$25</span></p>
+    </div>
+  </div>
+
+  <!-- SPAGHETTI -->
+  <div class="menu-box">
+    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0"
+         class="food-img" alt="Spaghetti">
+    <div class="menu-text">
+      <h2>SPAGHETTI MENU</h2>
+      <p> bariis<span>$15</span></p>
+      <p>baasto<span>$15</span></p>
+      <p>hilib<span>$15</span></p>
+      <p>pizza<span>$15</span></p>
+    </div>
+  </div>
+
+</div>
+
+<!-- ORDER SECTION -->
+<div class="order">
+  <input type="text" id="foodName" placeholder="Enter food name">
+  <input type="number" id="qty" placeholder="Enter quantity">
+  <button id="orderBtn">Order Now</button>
+  <p id="msg"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
